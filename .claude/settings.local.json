@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter create:*)",
+      "Bash(flutter pub get:*)",
+      "Bash(dart run build_runner build:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(flutter logs:*)",
+      "Bash(dart analyze:*)",
+      "Bash(kill:*)",
+      "Bash(flutter clean:*)"
+    ]
+  }
+}
